@@ -4,6 +4,10 @@ The latest list is on [researchermap.jp](https://researchmap.jp/mshira)
 
 ## Papers (Peer-reviewed)
 
+1. Issei Yamazaki, Hirotaka Goto, Kojiro Otoguro, Hiraku Nishimori, Masashi Shiraishi, Takuma Narizuka, "A behavioral principle underlying attacker-defender interactions in soccer," arXiv, 2026 *submitted*,
+
+   DOI: [10.48550/arXiv.2607.05845](https://doi.org/10.48550/arXiv.2607.05845)
+
 1. Momoe Sukegawa, Hirotsugu Azechi, Tatsumi Butsugan, Nadja Freund, Shiomi Hakataya, Tomohiro Iwata, Noriko Katsu, Koutarou D. Kimura, Hiroki Koda, Akiko Koto, Yuya Makiguchi, Hiroshi Matsui, Koji Miyoshi, Annakarina Mundorf, Hiraku Nishimori, Kazuo Okanoya, **Masashi Shiraishi**, Susumu Takahashi, Ryoya Tanaka, Genta Toya, Chitose Yamazaki, Shuhei J. Yamazaki, Takuya Maekawa, "DiverScan: attention-guided exploratory analysis of animal behaviour across diverse comparative experiments
 ," bioRxiv, 2026  *submitted*,
 
