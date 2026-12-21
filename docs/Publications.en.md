@@ -4,6 +4,11 @@ The latest list is on [researchermap.jp](https://researchmap.jp/mshira)
 
 ## Papers (Peer-reviewed)
 
+1. Momoe Sukegawa, Hirotsugu Azechi, Tatsumi Butsugan, Nadja Freund, Shiomi Hakataya, Tomohiro Iwata, Noriko Katsu, Koutarou D. Kimura, Hiroki Koda, Akiko Koto, Yuya Makiguchi, Hiroshi Matsui, Koji Miyoshi, Annakarina Mundorf, Hiraku Nishimori, Kazuo Okanoya, **Masashi Shiraishi**, Susumu Takahashi, Ryoya Tanaka, Genta Toya, Chitose Yamazaki, Shuhei J. Yamazaki, Takuya Maekawa, "DiverScan: attention-guided exploratory analysis of animal behaviour across diverse comparative experiments
+," bioRxiv, 2026  *submitted*,
+
+   DOI: [10.64898/2026.10.01.755818](https://doi.org/10.64898/2026.10.01.755818)
+
 1. Kazuma Hase, Tasuku Miyazaki, Seiya Oka, Noriyoshi Senoo, Hiraku Nishimori, **Masashi Shiraishi**, Ken Yoda, Kohta I. Kobayasi, Shizuko Hiryu, "Self-organized spectral adjustment in echolocation sounds within group-flying bats," Proceedings of the Royal Society B, 293(2080): 20260921, 2026
 
    DOI: [10.1098/rspb.2026.0921](https://doi.org/10.1098/rspb.2026.0921)
