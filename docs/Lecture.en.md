@@ -1,6 +1,7 @@
 # Lecture
 
 ## Current lectures
+
 | Year | Lecture Title | School |
 | -- | -- | -- |
 | 2025 ~ | Experiment Course of Intelligent Systems II | Department of Intelligent Systems, School of Information Systems, Hiroshima City  University |
@@ -12,7 +13,7 @@
 ## Previous lectures
 
 | Year | Lecture Title | School |
-| -- | -- |  -- |
+| -- | -- | -- |
 | 2023 ~ 2024 | Mathematics for Physics | Department of Mathematical Sciences Based on Modeling and Analysis, School of Interdisciplinary Mathematical Sciences, Meiji University |
 | 2020 ~ 2024 | Experiment Course of Mathematical Engineering 2 | Department of Mathematical Engineering, School of Engineering, Musashino University  |
 | 2023 | Programming Exercise 1 | Department of Mathematical Sciences Based on Modeling and Analysis, School of Interdisciplinary Mathematical Sciences, Meiji University |
