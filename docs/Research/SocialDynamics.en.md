@@ -24,6 +24,8 @@ In deserts with a steady wind and little sand, crescent-shaped dunes called **ba
 Sand flowing from the tips of one barchan reaches others downwind, so dunes affect one another even at a distance.
 
 Using the "crest line model," which describes the cross-section of a dune with a small number of variables, we study theoretically and numerically how incoming sand affects the shape and motion of barchans.
+When sand flows into a single point on the upwind slope, the central axis of the dune aligns with that point and its front-view profile becomes more sharply pointed.
+When sand flows into two points, the dune can split in two, depending on the amount of sand and the distance between the points.
 
 ## Paper List
 
