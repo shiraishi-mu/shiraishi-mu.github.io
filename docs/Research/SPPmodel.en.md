@@ -6,8 +6,6 @@ Each particle follows simple rules: it tries to keep its own speed while being a
 
 ## Patterns of collective motion
 
-![Schematic of marching in one direction, rotating in a ring, and swarming with mixed directions](../img/research/spp.en.svg)
-
 Even particles with simple rules produce diverse patterns when they gather.
 In the two-dimensional model we studied, three states appeared:
 

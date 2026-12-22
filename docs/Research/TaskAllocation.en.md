@@ -8,8 +8,6 @@ Understanding this mechanism helps explain the basic principles of collective be
 
 ## Analysis of Task-Allocation Mechanisms Using Large-Scale Data
 
-![When a tagged ant passes through the tube between the nest and the foraging arena, a reader logs the individual and the time](../img/research/rfid.en.svg)
-
 We attach a tiny RFID tag to each *Camponotus japonicus* worker and automatically record which ant passed between the nest and the foraging arena, and when.
 We measured five colonies of about 150 workers for about three months each on average, recording more than 170,000 passages in total.
 
@@ -23,8 +21,6 @@ The shape of the uneven workload and the persistence of the ranking did not matc
 Comparison with real data tells us where the model needs to be improved.
 
 ## The Impact of Interaction Network Structure on Task Allocation
-
-![With a weak stimulus only low-threshold ants work; with a strong stimulus high-threshold ants join in](../img/research/threshold.en.svg)
 
 In the response threshold model, a worker starts a task when the "stimulus," which represents the need for that task, exceeds the worker's own "threshold."
 Sensitive ants start first, and less sensitive ants join when more hands are needed, so the number of workers adjusts itself without a supervisor.

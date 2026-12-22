@@ -5,8 +5,6 @@ We analyze behavioral data from a range of animals together with researchers in 
 
 ## How bats flying in a group avoid interference
 
-![Schematic: call frequencies that are close together in solo flight spread apart in group flight](../img/research/bat.en.svg)
-
 Bats emit ultrasound and listen to the echoes to sense their surroundings (echolocation).
 In a group, their calls could easily be confused, but bats shift the frequency of their calls slightly to reduce interference.
 

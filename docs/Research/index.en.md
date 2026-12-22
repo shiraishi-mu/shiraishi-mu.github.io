@@ -11,8 +11,6 @@ Our laboratory studies how this happens through behavioral measurement, data ana
 
 ## How we work
 
-![Flow from measurement to data analysis, modeling and application, with model predictions tested by experiment](../img/research/approach.en.svg)
-
 - **Measurement and experiments**: We attach RFID tags to individual ants and record their behavior over several months. Through collaborations, we also work with measurements of bats, soccer players, and more.
 - **Data analysis**: We look for regularities hidden in groups using statistics, time series analysis, and network analysis.
 - **Mathematical modeling**: Drawing on statistical physics and nonlinear dynamics, we express simple behavioral rules as equations and programs, then reproduce and predict how the group behaves.
