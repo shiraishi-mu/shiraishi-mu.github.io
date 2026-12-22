@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 890 200" width="890" height="200" role="img" font-family="'Noto Sans JP','Noto Sans CJK JP','Hiragino Sans','Yu Gothic',Roboto,Arial,sans-serif">
+<title>研究の進め方</title>
+<defs><marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#546e7a"/></marker></defs>
+<rect width="890" height="200" rx="10" fill="#f7f9fa"/>
+<rect x="20" y="40" width="190" height="90" rx="8" fill="#fff" stroke="#00796b" stroke-width="2"/><text x="115" y="78" font-size="19" fill="#00796b" text-anchor="middle" font-weight="700">計測・実験</text>
+<text x="115" y="106" font-size="12.5" fill="#546e7a" text-anchor="middle" font-weight="400">個体を識別して長期間記録</text>
+<path d="M212 85H236" stroke="#546e7a" stroke-width="2" marker-end="url(#m)"/><rect x="240" y="40" width="190" height="90" rx="8" fill="#fff" stroke="#00796b" stroke-width="2"/><text x="335" y="78" font-size="19" fill="#00796b" text-anchor="middle" font-weight="700">データ解析</text>
+<text x="335" y="106" font-size="12.5" fill="#546e7a" text-anchor="middle" font-weight="400">統計・時系列・機械学習</text>
+<path d="M432 85H456" stroke="#546e7a" stroke-width="2" marker-end="url(#m)"/><rect x="460" y="40" width="190" height="90" rx="8" fill="#fff" stroke="#00796b" stroke-width="2"/><text x="555" y="78" font-size="19" fill="#00796b" text-anchor="middle" font-weight="700">数理モデル</text>
+<text x="555" y="106" font-size="12.5" fill="#546e7a" text-anchor="middle" font-weight="400">シミュレーションと理論</text>
+<path d="M652 85H676" stroke="#546e7a" stroke-width="2" marker-end="url(#m)"/><rect x="680" y="40" width="190" height="90" rx="8" fill="#fff" stroke="#ef6c00" stroke-width="2"/><text x="775" y="78" font-size="19" fill="#ef6c00" text-anchor="middle" font-weight="700">応用</text>
+<text x="775" y="106" font-size="12.5" fill="#546e7a" text-anchor="middle" font-weight="400">群知能システム</text>
+<path d="M555 134V160H115V136" fill="none" stroke="#546e7a" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#m)"/><text x="335" y="182" font-size="13.5" fill="#546e7a" text-anchor="middle" font-weight="400">モデルの予測を実験で確かめる</text>
+
+</svg>

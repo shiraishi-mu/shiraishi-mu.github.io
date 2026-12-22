@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 265" width="750" height="265" role="img" font-family="'Noto Sans JP','Noto Sans CJK JP','Hiragino Sans','Yu Gothic',Roboto,Arial,sans-serif">
+<title>Schematic of frequency adjustment</title>
+<defs><marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#546e7a"/></marker></defs>
+<rect width="750" height="265" rx="10" fill="#f7f9fa"/>
+<text x="210" y="34" font-size="17" fill="#263238" text-anchor="middle" font-weight="700">Flying alone</text>
+<path d="M60 220V60" stroke="#546e7a" stroke-width="2" marker-end="url(#m)"/><path d="M60 220H360" stroke="#90a4ae" stroke-width="2"/><path d="M80 132H340" stroke="#00796b" stroke-width="4" stroke-dasharray="34 14"/><path d="M80 140H340" stroke="#ef6c00" stroke-width="4" stroke-dasharray="34 14"/><path d="M80 148H340" stroke="#5c6bc0" stroke-width="4" stroke-dasharray="34 14"/><path d="M80 156H340" stroke="#c2185b" stroke-width="4" stroke-dasharray="34 14"/><text x="210" y="246" font-size="14" fill="#546e7a" text-anchor="middle" font-weight="400">Close together</text>
+<text transform="translate(46 140) rotate(-90)" font-size="13" fill="#546e7a" text-anchor="middle">Call frequency</text><text x="570" y="34" font-size="17" fill="#263238" text-anchor="middle" font-weight="700">Flying in a group</text>
+<path d="M420 220V60" stroke="#546e7a" stroke-width="2" marker-end="url(#m)"/><path d="M420 220H720" stroke="#90a4ae" stroke-width="2"/><path d="M440 84H700" stroke="#00796b" stroke-width="4" stroke-dasharray="34 14"/><path d="M440 116H700" stroke="#ef6c00" stroke-width="4" stroke-dasharray="34 14"/><path d="M440 148H700" stroke="#5c6bc0" stroke-width="4" stroke-dasharray="34 14"/><path d="M440 180H700" stroke="#c2185b" stroke-width="4" stroke-dasharray="34 14"/><text x="570" y="246" font-size="14" fill="#546e7a" text-anchor="middle" font-weight="400">Spread apart</text>
+<text transform="translate(406 140) rotate(-90)" font-size="13" fill="#546e7a" text-anchor="middle">Call frequency</text>
+</svg>
