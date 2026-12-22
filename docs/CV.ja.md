@@ -67,11 +67,12 @@ C/C++, Python 3, Julia, MATLAB
 
 ## 教育歴
 
-|  |  |
+| 取得年月 | 取得学位 |
 | -- | -- |
-| 2015.6 | Ph. D., Graduate School of Advanced Science and Engineering, Waseda University |
-| 2009.3 | Master Degree, Graduate School of Advanced Science and Engineering, Waseda University |
-| 2007.3 | BS, Department of Physics, School of Science and Engineering, Waseda University |
+| 2015.6 | 博士（理学）早稲田大学 |
+| 2015.3 | 早稲田大学大学院先進理工学研究科　物理学及応用物理学専攻　博士後期課程　満期単位取得退学 |
+| 2009.3 | 修士（工学）早稲田大学，早稲田大学大学院先進理工学研究科　物理学及応用物理学専攻　博士前期課程 |
+| 2007.3 | 学士（理学） 早稲田大学理工学部　物理学科 |
 
 ## 他の学術関連サイト
 

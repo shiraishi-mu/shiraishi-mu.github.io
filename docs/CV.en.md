@@ -79,7 +79,7 @@ C/C++, Python 3, Julia, MATLAB
 
 ## Education
 
-|  |  |
+| Year | Degree |
 | -- | -- |
 | 2015.6 | Ph. D., Graduate School of Advanced Science and Engineering, Waseda University |
 | 2009.3 | Master Degree, Graduate School of Advanced Science and Engineering, Waseda University |
