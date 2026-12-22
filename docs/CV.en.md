@@ -44,7 +44,7 @@ C/C++, Python 3, Julia, MATLAB
 
 ## GRANT
 
-| Year | | |
+| Year | Project Title | Research Category |
 | -- | -- | -- |
 | 2026.4 ~ 2030.3 | (分担者)生き物の社会に学ぶモノと知の流れの実験および理論的研究 |(Co-Investigator) Grant-in-Aid for Scientific Research (B) JSPS KAKENHI Grant #: 26K00677 |
 | 2022.4 ~ 2026.3 | (分担者)生物集団がもつ分業システムの個体間情報伝達ネットワーク構造役割の解明 |Grant-in-Aid for Early-Career Scientists JSPS KAKENHI Grant #: 22K17971 |
