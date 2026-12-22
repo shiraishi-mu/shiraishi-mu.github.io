@@ -47,3 +47,4 @@ We use [micro RFID tags](http://www.sk-el.co.jp/sales/rfid/experimentkit/index.h
 ## Misc
 
 - [MkDocs](https://www.mkdocs.org/)
+- [科研費LaTex](https://osksn2.hep.sci.osaka-u.ac.jp/~taku/kakenhiLaTeX/)
