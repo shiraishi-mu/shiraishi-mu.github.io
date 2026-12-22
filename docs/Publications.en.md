@@ -4,7 +4,7 @@ The latest list is on [researchermap.jp](https://researchmap.jp/mshira)
 
 ## Papers (Peer-reviewed)
 
-1. Issei Yamazaki, Hirotaka Goto, Kojiro Otoguro, Hiraku Nishimori, Masashi Shiraishi, Takuma Narizuka, "A behavioral principle underlying attacker-defender interactions in soccer," arXiv, 2026 *submitted*,
+1. Issei Yamazaki, Hirotaka Goto, Kojiro Otoguro, Hiraku Nishimori, **Masashi Shiraishi**, Takuma Narizuka, "A behavioral principle underlying attacker-defender interactions in soccer," arXiv, 2026 *submitted*,
 
    DOI: [10.48550/arXiv.2607.05845](https://doi.org/10.48550/arXiv.2607.05845)
 

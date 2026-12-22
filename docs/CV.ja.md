@@ -8,7 +8,6 @@
 
 連絡先 : shiraishi-m[at]hiroshima-cu.ac.jp
 
-
 ## 使用言語
 
 日本語、英語
@@ -33,7 +32,7 @@ C/C++, Python 3, Julia, MATLAB
 
 ## 外部研究費
 
-| Year | | |
+| 対象年 | | |
 |--|--|--|
 |2026.4 ~ 2030.3 | (分担者)生き物の社会に学ぶモノと知の流れの実験および理論的研究 |(Co-Investigator) Grant-in-Aid for Scientific Research (B) JSPS KAKENHI Grant #: 26K00677|
 |2022.4 ~ 2026.3 | 生物集団がもつ分業システムの個体間情報伝達ネットワーク構造役割の解明 |Grant-in-Aid for Early-Career Scientists JSPS KAKENHI Grant #: 22K17971|
@@ -44,7 +43,7 @@ C/C++, Python 3, Julia, MATLAB
 
 ## 担当講義
 
-| Year | Course Title | Affiliation |
+| 対象年 | 講義名 | 開講大学 |
 |--|--|--|
 | 2025 ~ | データ構造とアルゴリズムⅠ | 広島市立大学情報科学部 |
 | 2025 ~ | 数理計画法 | 広島市立大学情報科学部知能工学科 |

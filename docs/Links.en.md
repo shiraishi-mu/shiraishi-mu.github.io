@@ -18,8 +18,6 @@
 - [The University of Edinburgh](https://www.ed.ac.uk/)
   - [Institute of Perception, Action and Behaviour (IPAB), School of Informatics](https://web.inf.ed.ac.uk/ipab)
 
-
-
 ## Society & Conference
 
 - [The Physical Society of Japan](https://www.jps.or.jp/)
@@ -29,8 +27,6 @@
 - [Complex Systems Society](https://cssociety.org/home)
   - [Conference on Complex Systems 2021(CCS2021)](https://ccs2021.univ-lyon1.fr/#HOME)
 - [AROB-ISBC-SWARM](https://isarob.org/symposium/)
-
-
 
 ## Bio-Tracking Systems
 
@@ -43,12 +39,11 @@ Free non tag tracking system
 - [SK-Electronics Co., LTD.](http://www.sk-el.co.jp/)  
 We use [micro RFID tags](http://www.sk-el.co.jp/sales/rfid/experimentkit/index.html) in our research.
 
-
 ## Programming
 
 - [Python Japan (日本語)](https://www.python.jp/)
 - [Julia](https://julialang.org/)
 
-## Etc..
+## Misc
 
 - [MkDocs](https://www.mkdocs.org/)

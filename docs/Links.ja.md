@@ -44,6 +44,6 @@ We use [micro RFID tags](http://www.sk-el.co.jp/sales/rfid/experimentkit/index.h
 - [Python Japan (日本語)](https://www.python.jp/)
 - [Julia](https://julialang.org/)
 
-## Etc
+## Misc
 
 - [MkDocs](https://www.mkdocs.org/)

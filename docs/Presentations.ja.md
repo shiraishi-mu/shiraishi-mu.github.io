@@ -54,20 +54,14 @@
 
 1. **Masashi Shiraishi**, Osamu Yamanaka, Akinori Awazu and Hiraku Nishimori, “Analysis of Individual Foraging Bahavior of Camponotus japonicus Based on Observation Data using RFID chip”, Workshop on Interdisciplinary Applications of Nonlinear Science, Kagoshima, 2016. Nov
 
-
-
 ### 2015
 
 1. **Masashi Shiraishi** and Yoji Aizawa, “Lyapunov Analysis of Collective Patterns and Individual Behaviors in Swarm Dynamics”, SWARM 2015, Kyoto, JAPAN
-
-
 
 ### 2014
 
 1. **Masashi Shiraishi** and Yoji Aizawa, “Lyapunov Analysis of Collective Behaviors in Self-Propelled Particle Systems”, SICE Annual Conference 2014, Hokkaido, JAPAN
 1. **Masashi Shiraishi** and Yoji Aizawa, “Swarm Dynamics and Lyapunov Analysis”, 9th International Conference “Let’s Face Chaos through Nonlinear Dynamics”, Maribor, Slovenia, 2014
-
-
 
 ### 2013
 
@@ -75,13 +69,9 @@
 1. **Masashi Shiraishi** and Yoji Aizawa, “The Dynamics of Homing Pigeons- Lyapunov analysis and collective behavior?”, Physics of Emergent behavior 2013, Brighton, UK
 1. **Masashi Shiraishi** and Yoji Aizawa, “The dynamics of the individual properties and the collective behavior in living matter”, Dynamics Days Europe 2013, Madrid, Spain, 2013 (Poster)
 
-
-
 ### 2011
 
 1. **Masashi Shiraishi** and Yoji Aizawa, “A minimal model of homing behaviors of homing pigeons”, International Symposium on Complex System 2011, The University of Tokyo, Tokyo, Japan, December 1 and 2, 2011 (Poster)
-
-
 
 ### 2010
 
@@ -91,9 +81,11 @@
 
 1. Hubert Shum, Taku Komura, Masashi Shiraishi, and Shuntaro Yamazaki, “Interaction Patches for Multi-Character Animation”, SIGGRAPH Asia 2008, Singapore, December 10 - 13, 2008
 
-
-
 ## 国内学会
+
+### 2026
+
+1. **Masashi Shiraishi**, 社会性昆虫の協調メカニズムから見る群知能研究, IEEE SMC Society Hiroshima Chapter, 県立広島大学　サテライトキャンパスひろしま, 2026年5月9日
 
 ### 2025
 
@@ -117,7 +109,6 @@
 3. ナバロ矢部ソフィア, **白石允梓**, 西森拓，複数稜線モデルによる同軸・非同軸上のバルハンの衝突，日本物理学会2022年秋季大会, 東京工業大学大岡山キャンパス, 2022年9月12日
 4. 西森拓, **白石允梓**, 山中治，実データと数理モデルの組み合わせによるアリの採餌行動解析，日本物理学会2022年秋季大会, 東京工業大学大岡山キャンパス, 2022年9月15日
 
-
 ### 2021
 
 1. **白石允梓**, 山中治, 西森拓, 情報伝達構造の反応閾値モデルにおけるストレス応答への効果の解析, 日本物理学会2021年秋季大会, オンライン, 2021年9月22日
@@ -127,8 +118,6 @@
 ### 2020
 
 1. **白石允梓**, 山中治, 西森拓, 局所的情報交換に基づく反応閾値モデルによる分業メカニズムの解析, 日本物理学会第76回年次大会, オンライン, 2021年3月15日
-
-
 
 ### 2019
 
@@ -171,17 +160,12 @@
 1. **白石允梓**，“伝書鳩の帰巣モデルとその集団運動のLyapunovスペクトルによる解析”，首都大学東京理工学研究科物理学専攻非線形物理研究室セミナー，2013年4月23日
 1. **白石允梓**, 相澤洋二,  “力学モデルによる伝書鳩の群れの帰巣行動の個体パラメータの役割”, 第 68 回日本物理学会年次大会,2013. 3
 
-
-
 ### 2012
 
 1. **白石允梓**，“群れの科学”，身体性研究会（早稲田大学複雑系高等研究所），2012年4月21日
 2. **白石允梓**，“群れの科学”，早稲田大学先進理工学部物理学科山崎研究室セミナー，2012年4月27日
 
-
-
 ### 2011
 
 1. **白石允梓**, 相澤洋二, “伝書鳩の集団帰巣行動の力学モデルとリアプノフ解析”, 第 69回日本物理学会年次大会,2011. 3
 1. **Masashi Shiraishi** and Yoji Aizawa, “A Minimal model of group behaviors of homing pigeons”, 第 12 回計測自動制御学会・システムインテグレーション部門講演会(SI2011), 2011.12 
-
