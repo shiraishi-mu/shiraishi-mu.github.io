@@ -29,6 +29,7 @@ nav:
   - Publications: Publications.md
   - Presentations: Presentations.md
   - Lecture: Lecture.md
+  - Access: Access.md
   - Links: Links.md
   - Programming_Tips: 
     - Programming_Tips/index.md
@@ -59,6 +60,7 @@ plugins:
             Publications: 論文
             Presentations: 学会発表
             Lecture: 講義
+            Access: アクセス
             Links: リンク集
             Programming_Tips: プログラミングTIPS
 markdown_extensions:
