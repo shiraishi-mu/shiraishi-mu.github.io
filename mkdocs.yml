@@ -24,6 +24,8 @@ nav:
     - Research/index.md
     - TaskAllocation: Research/TaskAllocation.md
     - Collective & Individual Dynamics: Research/SPPmodel.md
+    - Animal Groups: Research/AnimalBehavior.md
+    - Society & Nature: Research/SocialDynamics.md
   - Publications: Publications.md
   - Presentations: Presentations.md
   - Lecture: Lecture.md
@@ -51,7 +53,9 @@ plugins:
             CV: CV
             Research: 研究内容
             TaskAllocation: 社会性昆虫における役割分担メカニズムの解明
-            Collective & Individual Dynamics: 自己駆動粒子系における集団運動と個体行動のダイナミクス集団・個体ダイナミクス
+            Collective & Individual Dynamics: 自己駆動粒子系における集団運動と個体行動のダイナミクス
+            Animal Groups: 動物の集団行動の計測とモデリング
+            Society & Nature: 社会や自然にみられる集団ダイナミクス
             Publications: 論文
             Presentations: 学会発表
             Lecture: 講義
