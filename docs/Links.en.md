@@ -30,6 +30,7 @@
 
 ## Bio-Tracking Systems
 
+- [AMADEUS](https://amadeus.jpmyrmecol.com/publication.html)
 - TRex ([paper ](https://elifesciences.org/articles/64000#content), [github](https://github.com/mooch443/trex), [docs](https://trex.run/docs/))
 - [AnTracks](https://sites.google.com/view/antracks)
 - [BugTag](https://www.robiotec.com/bugtag)
